@@ -46,7 +46,7 @@ Also: SQL Server, Entity Framework Core, Claude Code, Jira, Trello
 ---
 
 ## 📊 GitHub Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Mak&layout=compact&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Muhammad-Mak&layout=compact&theme=tokyonight)
 
 ---
 
