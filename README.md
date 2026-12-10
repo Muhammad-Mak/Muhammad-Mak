@@ -17,7 +17,7 @@ I build web apps end to end, from storefronts and admin panels to backend APIs, 
 
 ## 🛠️ Tech Stack
 ![Languages](https://skillicons.dev/icons?i=cs,cpp,py,js,ts,matlab)
-![Frameworks](https://skillicons.dev/icons?i=nextjs,react,vite,angular,dotnet,flutter)
+![Frameworks](https://skillicons.dev/icons?i=nextjs,react,vite,angular,dotnet)
 ![Tools](https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,docker)
 
 Also: SQL Server, Entity Framework Core, Claude Code, Jira, Trello
